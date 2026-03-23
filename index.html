@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+    <meta charset="UTF-8">
+    <title>AXENT Barber</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="popup" class="popup">
+    <div class="popup-content">
+        <h2>Randevu Al</h2>
+
+        <label>Berber Seç:</label>
+        <select>
+            <option>Ahmet</option>
+            <option>Mehmet</option>
+            <option>Ali</option>
+        </select>
+
+        <label>Tarih:</label>
+<input type="date" id="tarih">
+
+<h3>Saat Seç</h3>
+<div class="saatler" id="saatler"></div>
+
+        <button onclick="kapat()">Kapat</button>
+    </div>
+</div>
+<header>
+    <div class="overlay">
+        <h1>AXENT Barber</h1>
+        <p>Tarzını Yenile</p>
+        <p>En iyi kesim burada ✂️</p>
+    </div>
+</header>
+
+<section class="services">
+    <h2>Hizmetler</h2>
+    <div class="card">Saç Kesimi - 10€</div>
+    <div class="card">Sakal Tıraşı - 5€</div>
+    <div class="card">Fade - 12€</div>
+</section>
+
+<section class="contact">
+    <h2>Randevu</h2>
+  <a href="#" onclick="ac()">Randevu Al</a>
+</section>
+<script src="script.js"></script>
+</body>
+</html>
